@@ -1,8 +1,6 @@
 import os
 import sys
 
-sys.setrecursionlimit(200000)
-
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INPUT_PATH = os.path.join(ROOT_DIR, "Input.txt")
 OUTPUT_PATH = os.path.join(ROOT_DIR, "Output.txt")

@@ -3,5 +3,5 @@
 Competitive programming solutions, data structure implementations, and reusable templates in Python.
 
 ## Structure
-- `codeforces/` — Codeforces problem solutions
+- `Basics` — Codeforces problem solutions
 - `templates/` — Fast I/O and algorithm templates
