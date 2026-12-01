@@ -27,7 +27,7 @@ def solve():
     # \n = new line, \t = tab, \" = literal double quote, \\ = literal backslash
     print("Line 1\nLine 2")
     print("Col1\tCol2")
-    print("He said, \"Python is clean.\"")
+    print("He said, \"Python \\is\\ clean.\"")
 
     # Raw strings (prefix `r`) ignore backslashes — useful for file paths or regex:
     print(r"C:\new_folder\test.txt")
@@ -57,7 +57,7 @@ def solve():
     print(f"2 decimal places: {pi:.2f}")        # 3.14
     print(f"6 decimal places: {pi:.6f}")        # 3.141593
 
-    num = 7
+    num = 17
     print(f"Zero-padded to 4 digits: {num:04d}")  # 0007
     print(f"In binary: {num:b} | In hex: {num:x}")  # 111 | 7
 
