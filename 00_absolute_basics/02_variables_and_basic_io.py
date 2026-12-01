@@ -28,9 +28,16 @@ def solve():
     height = 5.9
     is_student = False
 
+    multilinepara = """
+Hey
+bro
+how are you?
+"""
+
     # Pass variable names directly to print():
     print(name)
     print(age)
+    print(multilinepara)
 
     # Separate multiple items with commas (Python inserts a space automatically):
     print("Name:", name, "| Age:", age)
@@ -79,8 +86,8 @@ def solve():
     # and returns it as a string (`str`).
     #
     # To test: put a word or name on line 1 of Input.txt and uncomment below:
-    # favorite_lang = input()
-    # print("You entered:", favorite_lang)
+    favorite_lang = input()
+    print("You entered:", favorite_lang)
 
     # =========================================================
     # DEEP DIVE (Optional — For C++ Developers & Future Review)

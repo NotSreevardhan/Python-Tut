@@ -91,6 +91,7 @@ def solve():
     #    - Python floors toward -infinity: `-7 // 2 == -4` and `-7 % 2 == 1`.
     #    - In Python, `a % b` shares the sign of the divisor `b`, so modular
     #      reduction `(a - b) % mod` works cleanly without adding `+ mod` first.
+    print("Modular for -ve numbers would be :",(3 - 5) % 9)
     # 3. Short-Circuit Evaluation: `A and B` stops if `A` is False; `A or B`
     #    stops if `A` is True (same as C++ `&&` and `||`).
     # 4. No `++` or `--`: Python has no increment/decrement operators; use `+= 1`.
