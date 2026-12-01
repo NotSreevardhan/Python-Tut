@@ -81,7 +81,7 @@ def solve():
     num = 42
     print("Binary (bin):", bin(num))          # '0b101010'
     print("Octal (oct):", oct(num))           # '0o52'
-    print("Hexadecimal (hex):", hex(num))     # '0x2a'
+    print("Hexadecimal (hex):", hex(num))     # '0x2a' i.e 0-9 and a-f (10-15)
 
     # Convert a string from ANY base (2 to 36) back to base-10 int:
     print("Binary '101010' -> int:", int("101010", 2))  # 42

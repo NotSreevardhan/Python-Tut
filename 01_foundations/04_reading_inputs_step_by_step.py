@@ -12,82 +12,72 @@ if os.path.exists(INPUT_PATH):
 
 def solve():
     """
-    CHAPTER 1.4: Reading Every Kind of Input (Beginner -> Competitive Programming)
-    GOAL: Parse single numbers, multiple values on one line, lists, and grids.
+    CHAPTER 1.4: Reading Basic Inputs (Single Values & Fixed Pairs)
+    GOAL: Read text, single numbers, and two values on the same line.
     PREREQUISITES: Chapters 1.1 - 1.3 (type casting, strings, strip).
+    NOTE: Reading lists of numbers and multi-line inputs will be covered
+          right after we learn Loops (Chapter 2) and Lists (Chapter 4).
     """
 
     # ---------------------------------------------------------
-    # PATTERN 1: Single Integer on One Line
-    # Input example:
-    #   42
+    # 1. READING A CLEAN WORD OR LINE OF TEXT
     # ---------------------------------------------------------
+    # input() reads one line as a string (str).
+    # Always attach .strip() so hidden newline characters ('\n') are removed.
+    raw_text = "   Hello Python\n"
+    clean_text = raw_text.strip()
+    print("Clean text:", clean_text)
+
+    # In a real problem, you write:
+    # word = input().strip()
+
+    # ---------------------------------------------------------
+    # 2. READING ONE INTEGER OR ONE DECIMAL NUMBER
+    # ---------------------------------------------------------
+    # Wrap input() inside int() or float() to convert the text into a number:
+    num_text = "42"
+    n = int(num_text)
+    print("Number + 8:", n + 8)
+
+    # In a real problem, you write:
     # n = int(input())
+    # price = float(input())
 
     # ---------------------------------------------------------
-    # PATTERN 2: Two or Three Space-Separated Integers on One Line
-    # Input example:
+    # 3. READING TWO VALUES ON THE SAME LINE (.split())
+    # ---------------------------------------------------------
+    # Often, input gives two numbers separated by a space on one line, e.g.:
     #   10 20
-    # ---------------------------------------------------------
-    # Step-by-step breakdown of how `map(int, input().split())` works:
-    #   1. input()          -> reads "10 20" (one string)
-    #   2. .split()         -> splits on whitespace into ["10", "20"] (list of strings)
-    #   3. map(int, ...)    -> applies int() to each string lazily
-    #   4. a, b = ...       -> unpacks the two integers into `a` and `b`
-    sample_line = "10 20"
-    a, b = map(int, sample_line.split())
-    print("Pattern 2 (a, b):", a, b, "| Sum:", a + b)
+    #
+    # Calling .split() breaks the string wherever there is whitespace:
+    line = "10 20"
+    a_text, b_text = line.split()   # a_text = "10", b_text = "20"
+
+    # Now convert each piece into an integer:
+    a = int(a_text)
+    b = int(b_text)
+    print("Two numbers:", a, b, "| Sum:", a + b)
 
     # ---------------------------------------------------------
-    # PATTERN 3: A Whole Line of Integers Into a List (Array)
-    # Input example:
-    #   5 12 7 3 9
+    # 4. SHORTHAND FOR TWO NUMBERS: map(int, ...)
     # ---------------------------------------------------------
-    # Wrap map(int, ...) inside list(...) to collect all numbers into a list:
-    sample_array_line = "5 12 7 3 9"
-    arr = list(map(int, sample_array_line.split()))
-    print("Pattern 3 (arr):", arr, "| First:", arr[0], "| Length:", len(arr))
+    # Instead of converting a_text and b_text one by one, map(int, ...)
+    # automatically applies int() to every piece returned by .split():
+    x, y = map(int, "15 25".split())
+    print("Shorthand sum:", x + y)
 
-    # ---------------------------------------------------------
-    # PATTERN 4: A Single String (Word) Without Trailing Newline
-    # Input example:
-    #   localization
-    # ---------------------------------------------------------
-    # Always call .strip() so trailing '\n' or '\r' characters don't sneak in!
-    sample_word = "  localization\n"
-    word = sample_word.strip()
-    print("Pattern 4 (word):", word, "| Length:", len(word))
-
-    # ---------------------------------------------------------
-    # PATTERN 5: Mixed Types on One Line (e.g., Name and Age)
-    # Input example:
-    #   Alice 21
-    # ---------------------------------------------------------
-    mixed_line = "Alice 21"
-    name_str, age_str = mixed_line.split()
-    age = int(age_str)
-    print(f"Pattern 5: {name_str} is {age} years old.")
+    # In a real problem, you write:
+    # a, b = map(int, input().split())
 
     # =========================================================
-    # DEEP DIVE (Competitive Programming Fast I/O)
+    # DEEP DIVE (Optional — Competitive Programming Note)
     # =========================================================
-    # 1. Why `input()` is slow in CP:
-    #    Built-in `input()` strips newlines and handles prompt flushing on every call.
-    #    For N = 200,000 lines, `input()` alone can take ~0.4s-0.8s (causing TLE).
-    #
-    # 2. Fast Line-by-Line I/O (Drop-in replacement):
-    #    Put `input = sys.stdin.readline` at the top of `solve()`.
-    #    - `int(input())` works identically (int() ignores trailing '\n').
-    #    - `map(int, input().split())` works identically (.split() ignores '\n').
-    #    - IMPORTANT: For reading a string, ALWAYS write `input().strip()`,
-    #      because `sys.stdin.readline()` keeps the trailing '\n'!
-    #
-    # 3. Ultra-Fast Token-Based I/O (Reads entire input at once):
-    #    tokens = sys.stdin.read().split()
-    #    it = iter(tokens)
-    #    n = int(next(it))
-    #    arr = [int(next(it)) for _ in range(n)]
-    #    This handles arbitrary line breaks/spaces across any input file in C-speed.
+    # - `input()` is simple and safe for beginners, though slightly slower when
+    #   reading hundreds of thousands of lines in competitive programming.
+    # - In CP, placing `input = sys.stdin.readline` at the top of `solve()`
+    #   makes `int(input())` and `map(int, input().split())` run at C speed.
+    # - Remember: `sys.stdin.readline()` keeps the trailing `\n`, so always
+    #   use `input().strip()` when reading strings!
 
 
 if __name__ == "__main__":
