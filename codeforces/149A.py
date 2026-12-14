@@ -18,13 +18,16 @@ def solve():
     count = 0
     months = 0
     flag = True
+    if k == 0:
+        print(0)
+        return
     for val in arr:
+        count += val
+        months += 1
         if count >= k:
             print(months)
             flag = False
             break
-        count += val
-        months += 1
     if flag:
         print(-1)
 if __name__ == "__main__":

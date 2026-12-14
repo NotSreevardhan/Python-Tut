@@ -52,6 +52,10 @@ Line A
 Line B
 Line C
 """)
+    print("Line D")
+    print("Line D" , end="\n" , sep=" ")
+    print("Line X", "Line Z" , end="\n" , sep=" Hello ")
+    print("Line Y")
 
     # =========================================================
     # DEEP DIVE (Optional — For C++ Developers & Future Review)
