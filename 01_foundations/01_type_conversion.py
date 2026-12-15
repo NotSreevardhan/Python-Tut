@@ -16,7 +16,6 @@ def solve():
     GOAL: Convert data between str, int, float, and bool safely.
     PREREQUISITES: Chapter 0 (variables, basic types, operators).
     """
-
     # ---------------------------------------------------------
     # 1. WHY TYPE CONVERSION MATTERS
     # ---------------------------------------------------------
@@ -25,13 +24,19 @@ def solve():
     age_text = "25"
     # age_text + 5   <-- This crashes with TypeError!
 
-    # Convert text to an integer using int():
     age = int(age_text)
-    print("Age next year:", age + 1)          # 26
+    print(type(age) , type(age_text))
+
+    # Convert text to an integer using int():
+    age_text = int(age_text)
+    print(type(age) , type(age_text))
+
+    print("Age next year:", age_text + 1)          # 26
 
     # Convert text to a decimal number using float():
     price_text = "19.99"
-    price = float(price_text)
+    price = int(float(price_text))
+    print(type(price))
     print("Double price:", price * 2)         # 39.98
 
     # ---------------------------------------------------------

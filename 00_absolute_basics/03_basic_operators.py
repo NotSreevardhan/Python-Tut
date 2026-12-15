@@ -20,7 +20,7 @@ def solve():
     # ---------------------------------------------------------
     # 1. ARITHMETIC OPERATORS (Math)
     # ---------------------------------------------------------
-    a = 10
+    a = -10
     b = 3
 
     print("Addition (10 + 3):", a + b)            # 13
@@ -28,7 +28,7 @@ def solve():
     print("Multiplication (10 * 3):", a * b)      # 30
 
     # Division has TWO distinct operators in Python:
-    print("True Division (10 / 3):", a / b)       # 3.3333333333333335 (returns float)
+    print("True Division (10 / 3):", a / b)       # -3.3333333333333335 (returns float)
     print("Floor Division (10 // 3):", a // b)    # 3 (drops decimal, rounds down)
 
     # Remainder & Exponents:

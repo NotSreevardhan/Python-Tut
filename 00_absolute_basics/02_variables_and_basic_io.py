@@ -40,7 +40,7 @@ how are you?
     print(multilinepara)
 
     # Separate multiple items with commas (Python inserts a space automatically):
-    print("Name:", name, "| Age:", age)
+    print("Name:", name, "| Age:", age , sep="X")
 
     # ---------------------------------------------------------
     # 2. UPDATING A VARIABLE'S VALUE
@@ -86,7 +86,10 @@ how are you?
     # and returns it as a string (`str`).
     #
     # To test: put a word or name on line 1 of Input.txt and uncomment below:
+    st = "3 4"
     favorite_lang = input()
+    op = list(favorite_lang)
+    print(op)
     print("You entered:", favorite_lang)
 
     # =========================================================
