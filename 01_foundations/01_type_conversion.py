@@ -83,7 +83,7 @@ def solve():
     # 5. NUMBER BASE CONVERSIONS (Binary, Octal, Hex)
     # ---------------------------------------------------------
     # Convert an integer into base-2, base-8, or base-16 strings:
-    num = 42
+    num = 18
     print("Binary (bin):", bin(num))          # '0b101010'
     print("Octal (oct):", oct(num))           # '0o52'
     print("Hexadecimal (hex):", hex(num))     # '0x2a' i.e 0-9 and a-f (10-15)
@@ -103,7 +103,6 @@ def solve():
     #    for None using `x is None` or `x is not None` rather than `x == None`.
     # 3. `bool` is a subclass of `int`: `True == 1` and `False == 0` are both True,
     #    so `True + True == 2` works (handy for counting conditions in CP).
-
 
 if __name__ == "__main__":
     solve()

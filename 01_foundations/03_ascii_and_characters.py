@@ -33,6 +33,10 @@ def solve():
     # 2. ord() AND chr() — CONVERTING CHAR <-> INTEGER
     # ---------------------------------------------------------
     # ord(ch): Character -> Integer code (think: "ordinal")
+
+    print(ord('a') , ord('A'))
+    print(chr(ord('p') - 32))
+
     print("ord('A'):", ord("A"))        # 65
     print("ord('a'):", ord("a"))        # 97
     print("ord('0'):", ord("0"))        # 48

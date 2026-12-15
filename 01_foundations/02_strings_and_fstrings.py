@@ -51,8 +51,9 @@ def solve():
     solved = 14
     total = 100
     print(f"{name} has solved {solved}/{total} problems ({solved + 1} next!).")
+    print(name , "has solved" , solved ,"/",total, "problems.")
 
-    # Number formatting inside f-strings:
+    # Number formatting inside f-strings: (Rounds off)
     pi = 3.1415926535
     print(f"2 decimal places: {pi:.2f}")        # 3.14
     print(f"6 decimal places: {pi:.6f}")        # 3.141593
