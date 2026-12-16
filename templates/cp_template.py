@@ -10,7 +10,7 @@ if os.path.exists(INPUT_PATH):
     sys.stdout = open(OUTPUT_PATH, "w")
 
 def solve():
-    print("Solving")
+    print(-13%9)
 
 if __name__ == "__main__":
     solve()

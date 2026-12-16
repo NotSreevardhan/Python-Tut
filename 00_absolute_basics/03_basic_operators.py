@@ -30,7 +30,7 @@ def solve():
     # Division has TWO distinct operators in Python:
     print("True Division (10 / 3):", a / b)       # -3.3333333333333335 (returns float)
     print("Floor Division (10 // 3):", a // b)    # 3 (drops decimal, rounds down)
-
+    print(-11//3 , 13//3)
     # Remainder & Exponents:
     print("Remainder / Modulo (10 % 3):", a % b)  # 1 (remainder of 10 divided by 3)
     print("Power / Exponent (10 ** 3):", a ** b)  # 1000 (10 raised to the power 3)

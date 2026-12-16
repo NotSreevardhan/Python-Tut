@@ -27,10 +27,10 @@ def solve():
     # \n = new line, \t = tab, \" = literal double quote, \\ = literal backslash
     print("Line 1\nLine 2")
     print("Col1\tCol2")
-    print("He said, \"Python \\is\\ clean.\"")
+    print("He said, \"Python \\is\\ clean.\"\"")
 
     # Raw strings (prefix `r`) ignore backslashes — useful for file paths or regex:
-    print(r"C:\new_folder\test.txt")
+    print(r"C:\new_folder\\test.txt")
 
     # ---------------------------------------------------------
     # 2. JOINING, REPEATING & MEASURING LENGTH
@@ -47,14 +47,15 @@ def solve():
     # ---------------------------------------------------------
     # Put `f` before the opening quote, and place variables or expressions inside { }.
     # No str() conversion needed!
-    name = "Sreevardhan"
+    name = "X"
     solved = 14
     total = 100
-    print(f"{name} has solved {solved}/{total} problems ({solved + 1} next!).")
-    print(name , "has solved" , solved ,"/",total, "problems.")
+    print(f"{name} has solved {solved}/{total} problems")
+
+    print(name       , "h sd" , solved ,"/",total, "problems." , sep="" , end="XXXX")
 
     # Number formatting inside f-strings: (Rounds off)
-    pi = 3.1415926535
+    pi = 3.1415925535
     print(f"2 decimal places: {pi:.2f}")        # 3.14
     print(f"6 decimal places: {pi:.6f}")        # 3.141593
 
@@ -65,7 +66,7 @@ def solve():
     # ---------------------------------------------------------
     # 4. ESSENTIAL STRING CLEANUP & CASE METHODS
     # ---------------------------------------------------------
-    raw_input = "   PyThOn PrOgRaMmInG   \n"
+    raw_input = "   P   yThOn PrOgRaMmInG   \n  xx   \n"
 
     # strip() removes leading & trailing whitespace (spaces, tabs, \n):
     clean = raw_input.strip()
