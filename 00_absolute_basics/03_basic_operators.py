@@ -96,7 +96,7 @@ def solve():
     # 3. Short-Circuit Evaluation: `A and B` stops if `A` is False; `A or B`
     #    stops if `A` is True (same as C++ `&&` and `||`).
     # 4. No `++` or `--`: Python has no increment/decrement operators; use `+= 1`.
-
+    print(round(1.42))
 
 if __name__ == "__main__":
     solve()

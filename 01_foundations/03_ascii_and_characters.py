@@ -35,7 +35,15 @@ def solve():
     # ord(ch): Character -> Integer code (think: "ordinal")
 
     print(ord('a') , ord('A'))
-    print(chr(ord('p') - 32))
+    print(chr(ord('q') - (ord('a') - ord('A'))))
+    print(chr((ord('q') - ord('a')) + ord('A')))
+
+    #print(int(ord(chr(ord(input())))))
+    #print(type(ord(chr(ord(input())))))
+    #print(input())
+    #print(ord(input()))
+    #print(chr(ord(input())))
+    #print(type(chr(ord(input()))))
 
     print("ord('A'):", ord("A"))        # 65
     print("ord('a'):", ord("a"))        # 97
@@ -57,7 +65,7 @@ def solve():
     print(f"Index of '{ch}' (0-based):", alphabet_index)  # 3
 
     # Convert 0..25 back to 'a'..'z':
-    back_to_char = chr(ord("a") + 3)
+    back_to_char = chr(ord("m") + 3)
     print("Index 3 back to char:", back_to_char)          # 'd'
 
     # Convert digit character '7' to integer 7 without int():

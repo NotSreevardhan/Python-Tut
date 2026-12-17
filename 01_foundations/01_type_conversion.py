@@ -44,8 +44,7 @@ def solve():
     # ---------------------------------------------------------
     # float -> int (truncates everything after the decimal point):
     print("int(3.99):", int(3.99))            # 3
-    print("int(-3.99):", int(-3.99))          # -3
-
+    print("int(-3.99):", int(-3.99))          #-3
     # int -> float:
     print("float(7):", float(7))              # 7.0
 
