@@ -28,16 +28,14 @@ Expected Input.txt:
 4
 """
 
-import os
 import sys
+from pathlib import Path
 
-ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-INPUT_PATH = os.path.join(ROOT_DIR, "Input.txt")
-OUTPUT_PATH = os.path.join(ROOT_DIR, "Output.txt")
-
-if os.path.exists(INPUT_PATH):
-    sys.stdin = open(INPUT_PATH, "r")
-    sys.stdout = open(OUTPUT_PATH, "w")
+for parent in Path(__file__).resolve().parents:
+    if (parent / "Input.txt").exists():
+        sys.stdin = open(parent / "Input.txt", "r")
+        sys.stdout = open(parent / "Output.txt", "w")
+        break
 
 input = sys.stdin.readline
 
