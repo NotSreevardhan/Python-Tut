@@ -12,6 +12,6 @@ if os.path.exists(INPUT_PATH):
 input =  sys.stdin.readline
 
 def solve():
-
+    print("Bye")
 if __name__ == "__main__":
     solve()
