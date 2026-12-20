@@ -12,10 +12,11 @@ if os.path.exists(INPUT_PATH):
 
 # Helper functions are usually defined ABOVE solve() so solve() can call them.
 def greet_user(name):
+    x = 5
     print(f"Hello, {name}! Welcome to functions.")
 
 
-def add(a, b):
+def addx(a, b):
     return a + b
 
 
@@ -25,7 +26,7 @@ def min_and_max(a, b):
     return b, a
 
 
-def power(base, exponent=2):
+def powerx(base, exponent=2):
     return base ** exponent
 
 
@@ -52,7 +53,7 @@ def solve():
     # - `return`: sends a result back to the caller and immediately exits
     #   the function.
     # - A function without `return` automatically returns `None`.
-    result = add(10, 25)
+    result = addx(10, 25)
     print("10 + 25 =", result)
 
     # Returning multiple values (Python packs them as a tuple and unpacks them):
@@ -63,8 +64,8 @@ def solve():
     # 3. DEFAULT PARAMETER VALUES
     # ---------------------------------------------------------
     # In `def power(base, exponent=2):`, `exponent` defaults to 2 if omitted:
-    print("5 squared (default):", power(5))       # 25
-    print("5 cubed (explicit):", power(5, 3))     # 125
+    print("5 squared (default):", powerx(5))       # 25
+    print("5 cubed (explicit):", powerx(5, 3))     # 125
 
     # ---------------------------------------------------------
     # 4. VARIABLE SCOPE (Local vs. Global)

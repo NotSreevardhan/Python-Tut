@@ -9,8 +9,9 @@ if os.path.exists(INPUT_PATH):
     sys.stdin = open(INPUT_PATH, "r")
     sys.stdout = open(OUTPUT_PATH, "w")
 
+input =  sys.stdin.readline
+
 def solve():
-    print(-13%9)
 
 if __name__ == "__main__":
     solve()

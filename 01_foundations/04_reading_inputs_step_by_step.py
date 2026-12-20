@@ -49,7 +49,7 @@ def solve():
     # Often, input gives two numbers separated by a space on one line, e.g.:
     #   10 20
     #
-    # Calling .split() breaks the string wherever there is whitespace:
+    # Calling .split() breaks the string wherever there is whitespace: returns a list
     line = "10 20"
     a_text, b_text = line.split()   # a_text = "10", b_text = "20"
 
@@ -64,7 +64,10 @@ def solve():
     # Instead of converting a_text and b_text one by one, map(int, ...)
     # automatically applies int() to every piece returned by .split():
     x, y = map(int, "15 25".split())
+
     print("Shorthand sum:", x + y)
+
+    print(sys.stdin.readline().split())
 
     # In a real problem, you write:
     # a, b = map(int, input().split())

@@ -27,7 +27,7 @@ def solve():
     # \n = new line, \t = tab, \" = literal double quote, \\ = literal backslash
     print("Line 1\nLine 2")
     print("Col1\tCol2")
-    print("He said, \"Python \\is\\ clean.\"\"")
+    print("He said, \"Python \\is\\ \\\" clean.\"\"")
 
     # Raw strings (prefix `r`) ignore backslashes — useful for file paths or regex:
     print(r"C:\new_folder\\test.txt")
@@ -52,7 +52,7 @@ def solve():
     total = 100
     print(f"{name} has solved {solved}/{total} problems")
 
-    print(name       , "h sd" , solved ,"/",total, "problems." , sep="" , end="XXXX")
+    print(name ,"h, sd," , solved ,"/",total, "problems." , sep="" , end="XXXX")
 
     # Number formatting inside f-strings: (Rounds off)
     pi = 3.1415925535

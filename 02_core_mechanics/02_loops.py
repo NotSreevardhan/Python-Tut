@@ -58,8 +58,14 @@ def solve():
     # ---------------------------------------------------------
     # In Python, a `for` loop can step through each character of a string directly:
     word = "CODE"
-    for ch in word:
-        print("Char:", ch)
+    print(word[0])
+
+    for i in range(len(word)):
+        print(word[i], end=" ")
+        print(i , word[i])
+
+    for i , ch in enumerate(word):
+        print("Char:", i , ch)
 
     # ---------------------------------------------------------
     # 4. `break`, `continue`, AND `pass`
@@ -76,6 +82,33 @@ def solve():
             break      # Stop the loop completely when num reaches 7
         print(num, end=" ")
     print()
+    print()
+
+    for i in range (0, 10):
+        if i%2 == 0:
+            continue
+            print("World", end=" ")
+        print(i, end=" ")
+
+
+    print()
+    print()
+
+    for i in range (0, 10):
+        if i%2 == 0:
+            pass
+            print("World", end=" ")
+        if i%3 == 0:
+            continue
+        print(i, end=" ")
+
+    print()
+
+    for i in range(10):
+        x = 4
+        x += 1
+    print(x)
+
 
     # ---------------------------------------------------------
     # 5. PRACTICAL PATTERN: SUMMING NUMBERS & TEST CASE LOOPS
@@ -85,6 +118,12 @@ def solve():
     for i in range(1, 11):
         total += i
     print("Sum 1..10:", total)
+
+    for i in range(1, 5):
+        for j in range(1, 5):
+            print(i,end="")
+        print()
+
 
     # Competitive Programming Standard Test-Case Loop:
     # Use `_` as the loop variable name when you don't need the counter value:

@@ -1,8 +1,3 @@
 4
-4
-4
-4
-4
-4
-4
-4
+
+theju(4) -> theju(3) -> theju(2) -> theju(1) -> theju(0)

@@ -53,7 +53,10 @@ def solve():
     has_ticket = True
     is_vip = False
 
-    if has_ticket and is_vip:
+    if not True or False and True:
+        print("Vip.")
+
+    if not has_ticket and is_vip or has_ticket:
         print("Enter through VIP lounge.")
     elif has_ticket or is_vip:
         print("Enter through main gate.")
@@ -86,7 +89,7 @@ def solve():
     # 5. TERNARY EXPRESSION (One-Line if / else)
     # ---------------------------------------------------------
     # Syntax: <value_if_true> if <condition> else <value_if_false>
-    a, b = 15, 27
+    a, b = 28, 27
     larger = a if a > b else b
     parity = "Even" if larger % 2 == 0 else "Odd"
     print(f"Larger: {larger} ({parity})")
