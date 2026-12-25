@@ -118,7 +118,7 @@ def clean_initials(first, last):
 
 
 def variant_3_initials():
-    tag = clean_initials("  sree ", "  elavarthi ")
+    tag = clean_initials("  sree ", "  xx ")
     print("Initials:", tag)
 
 

@@ -66,7 +66,7 @@ def solve():
     # Nested if (an `if` inside another `if`):
     num = 12
     if num > 0:
-        if num % 2 == 0:
+        if num % 2:
             print(f"{num} is a positive even number.")
         else:
             print(f"{num} is a positive odd number.")
